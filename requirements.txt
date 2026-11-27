@@ -1,0 +1,25 @@
+@'
+streamlit
+langchain
+langchain-openai
+langchain-community
+langchain-experimental
+langchain-neo4j
+langchain-text-splitters
+neo4j
+python-dotenv
+beautifulsoup4
+requests
+pypdf
+langsmith
+ragas
+pytest
+certifi
+langchain
+langchain-openai
+langchain-neo4j
+python-dotenv
+neo4j
+truststore
+streamlit
+'@ | Set-Content requirements.txt
